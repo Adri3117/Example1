@@ -116,7 +116,7 @@ MonoBehaviour:
   m_symmetricProjection: 0
   m_optimizeMultiviewRenderRegions: 0
   m_multiviewRenderRegionsOptimizationMode: 0
-  m_hasMigratedMultiviewRenderRegionSetting: 0
+  m_hasMigratedMultiviewRenderRegionSetting: 1
   m_foveatedRenderingApi: 1
   m_useOpenXRPredictedTime: 1
 --- !u!114 &-7422862290694326858
@@ -497,6 +497,30 @@ MonoBehaviour:
   targetOpenXRApiVersion: 
   required: 0
   customRuntimeLoaderName: 
+--- !u!114 &-4152565486823396483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac45ba33a6cb81f468c7bf0bfcd05775, type: 3}
+  m_Name: MetaHandTrackingDataSourceFeature Standalone
+  m_EditorClassIdentifier: Oculus.VR::Meta.XR.MetaHandTrackingDataSourceFeature
+  m_enabled: 0
+  nameUi: Meta XR Hand Tracking Data Source
+  version: 0.0.1
+  featureIdInternal: com.meta.openxr.feature.handtrackingdatasource
+  openxrExtensionStrings: XR_EXT_hand_tracking_data_source XR_META_hand_tracking_wide_motion_mode2 XR_EXT_hand_joints_motion_range
+  company: Meta
+  priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
+  m_WideMotionModeEnabled: 0
+  m_ControllerDrivenHandPoses: 0
 --- !u!114 &-3971802882993734279
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1136,6 +1160,28 @@ MonoBehaviour:
   customRuntimeLoaderName: 
   m_LeftHandPreference: 2
   m_RightHandPreference: 2
+--- !u!114 &3291002165377295014
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f6e474bff397ab5bbad2f935509283e, type: 3}
+  m_Name: MicrogestureOpenXRFeature Android
+  m_EditorClassIdentifier: Oculus.Interaction.UnityXR::Oculus.Interaction.Input.UnityXR.MicrogestureOpenXRFeature
+  m_enabled: 0
+  nameUi: Meta Hand Microgestures
+  version: 0.0.1
+  featureIdInternal: com.meta.openxr.feature.input.hand.microgestures
+  openxrExtensionStrings: XR_META_hand_tracking_microgestures XR_EXT_hand_interaction
+  company: Meta
+  priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
 --- !u!114 &3439862279395027509
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1204,6 +1250,30 @@ MonoBehaviour:
   customRuntimeLoaderName: 
   m_LeftMotionRange: 1
   m_RightMotionRange: 1
+--- !u!114 &4032978333144745130
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac45ba33a6cb81f468c7bf0bfcd05775, type: 3}
+  m_Name: MetaHandTrackingDataSourceFeature Android
+  m_EditorClassIdentifier: Oculus.VR::Meta.XR.MetaHandTrackingDataSourceFeature
+  m_enabled: 0
+  nameUi: Meta XR Hand Tracking Data Source
+  version: 0.0.1
+  featureIdInternal: com.meta.openxr.feature.handtrackingdatasource
+  openxrExtensionStrings: XR_EXT_hand_tracking_data_source XR_META_hand_tracking_wide_motion_mode2 XR_EXT_hand_joints_motion_range
+  company: Meta
+  priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
+  m_WideMotionModeEnabled: 0
+  m_ControllerDrivenHandPoses: 0
 --- !u!114 &4182624089440870223
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1253,6 +1323,8 @@ MonoBehaviour:
   - {fileID: -3389015796102321257}
   - {fileID: 5078317458855866644}
   - {fileID: -5606557863099368117}
+  - {fileID: 3291002165377295014}
+  - {fileID: 4032978333144745130}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -1495,40 +1567,42 @@ MonoBehaviour:
   m_Name: Standalone
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.OpenXRSettings
   features:
-  - {fileID: -6202817802927359386}
-  - {fileID: 9187228655890258560}
-  - {fileID: 4197852257563303261}
-  - {fileID: 8874265573384540410}
-  - {fileID: -7422862290694326858}
-  - {fileID: -742045545905505941}
-  - {fileID: -2282193940435624402}
-  - {fileID: 435254758974388071}
-  - {fileID: 8676707388836471968}
-  - {fileID: 8469633316574113619}
-  - {fileID: -8048353546090930533}
-  - {fileID: -2327561858686472170}
-  - {fileID: -4395594673729342931}
-  - {fileID: -468627291257224873}
-  - {fileID: -5216756693856848859}
-  - {fileID: 8358389548387995179}
-  - {fileID: -4946642454355271702}
-  - {fileID: 8509405909449949378}
-  - {fileID: -8412157448178389120}
   - {fileID: 6993673213788155250}
-  - {fileID: 6351693579419388554}
-  - {fileID: 972840074633912696}
-  - {fileID: 6146098999342848845}
-  - {fileID: -8813896187346877201}
-  - {fileID: 576974402266346128}
-  - {fileID: -6995014526205491172}
-  - {fileID: -3595518597431450344}
+  - {fileID: 8874265573384540410}
+  - {fileID: -8412157448178389120}
+  - {fileID: -468627291257224873}
+  - {fileID: -4395594673729342931}
+  - {fileID: 8676707388836471968}
   - {fileID: -1857621362795619588}
-  - {fileID: 3439862279395027509}
-  - {fileID: -4869199545838141487}
-  - {fileID: -8831603888970583349}
-  - {fileID: -5965323483316083810}
   - {fileID: -1567250796644950548}
+  - {fileID: 8509405909449949378}
+  - {fileID: 972840074633912696}
+  - {fileID: -5965323483316083810}
+  - {fileID: 435254758974388071}
+  - {fileID: -2282193940435624402}
+  - {fileID: 6146098999342848845}
+  - {fileID: 6351693579419388554}
+  - {fileID: -8831603888970583349}
+  - {fileID: -742045545905505941}
+  - {fileID: -6995014526205491172}
+  - {fileID: 576974402266346128}
+  - {fileID: 4197852257563303261}
+  - {fileID: 8358389548387995179}
+  - {fileID: -5216756693856848859}
+  - {fileID: -2327561858686472170}
+  - {fileID: -8048353546090930533}
   - {fileID: 3491923934104042711}
+  - {fileID: 3439862279395027509}
+  - {fileID: 9187228655890258560}
+  - {fileID: -8813896187346877201}
+  - {fileID: 8469633316574113619}
+  - {fileID: -3595518597431450344}
+  - {fileID: -6202817802927359386}
+  - {fileID: -4946642454355271702}
+  - {fileID: -4869199545838141487}
+  - {fileID: -7422862290694326858}
+  - {fileID: 7151215931624231905}
+  - {fileID: -4152565486823396483}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -1577,6 +1651,28 @@ MonoBehaviour:
       m_JsonFileName: XrApiLayer_METAX_operator.json
       m_LibraryArchitecture: 1
       m_IsEnabled: 1
+--- !u!114 &7151215931624231905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f6e474bff397ab5bbad2f935509283e, type: 3}
+  m_Name: MicrogestureOpenXRFeature Standalone
+  m_EditorClassIdentifier: Oculus.Interaction.UnityXR::Oculus.Interaction.Input.UnityXR.MicrogestureOpenXRFeature
+  m_enabled: 0
+  nameUi: Meta Hand Microgestures
+  version: 0.0.1
+  featureIdInternal: com.meta.openxr.feature.input.hand.microgestures
+  openxrExtensionStrings: XR_META_hand_tracking_microgestures XR_EXT_hand_interaction
+  company: Meta
+  priority: 0
+  targetOpenXRApiVersion: 
+  required: 0
+  customRuntimeLoaderName: 
 --- !u!114 &7648178523340577161
 MonoBehaviour:
   m_ObjectHideFlags: 0
