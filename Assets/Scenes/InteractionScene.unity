@@ -982,6 +982,7 @@ GameObject:
   - component: {fileID: 782665228}
   - component: {fileID: 782665233}
   - component: {fileID: 782665232}
+  - component: {fileID: 782665235}
   - component: {fileID: 782665234}
   m_Layer: 0
   m_Name: Cube
@@ -1180,6 +1181,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 782665235}
+        m_TargetAssemblyTypeName: OnButton, Assembly-CSharp
+        m_MethodName: OnButtonDown
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   _whenUnselect:
     m_PersistentCalls:
       m_Calls: []
@@ -1195,6 +1208,18 @@ MonoBehaviour:
   _whenSelectingInteractorViewRemoved:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &782665235
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 782665227}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1a314b66c9384e42aa8baf72b8634cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OnButton
 --- !u!1 &867852430
 GameObject:
   m_ObjectHideFlags: 0

@@ -333,7 +333,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c4b862ee14fb479fbfe5fffe655d3ed3, type: 3}
   m_Name: MetaQuestTouchProControllerProfile Android
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.Interactions.MetaQuestTouchProControllerProfile
-  m_enabled: 1
+  m_enabled: 0
   nameUi: Meta Quest Touch Pro Controller Profile
   version: 0.0.1
   featureIdInternal: com.unity.openxr.feature.input.metaquestpro
@@ -924,7 +924,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b7365b139f7aec43b23d26b7a48b5a6, type: 3}
   m_Name: MetaQuestTouchPlusControllerProfile Android
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.Interactions.MetaQuestTouchPlusControllerProfile
-  m_enabled: 1
+  m_enabled: 0
   nameUi: Meta Quest Touch Plus Controller Profile
   version: 0.0.1
   featureIdInternal: com.unity.openxr.feature.input.metaquestplus
@@ -1544,7 +1544,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: feeef8d85de8db242bdda70cc7ff5acd, type: 3}
   m_Name: OculusTouchControllerProfile Android
   m_EditorClassIdentifier: Unity.XR.OpenXR::UnityEngine.XR.OpenXR.Features.Interactions.OculusTouchControllerProfile
-  m_enabled: 1
+  m_enabled: 0
   nameUi: Oculus Touch Controller Profile
   version: 0.0.1
   featureIdInternal: com.unity.openxr.feature.input.oculustouch
@@ -1583,6 +1583,7 @@ MonoBehaviour:
   - {fileID: 6146098999342848845}
   - {fileID: 6351693579419388554}
   - {fileID: -8831603888970583349}
+  - {fileID: 7151215931624231905}
   - {fileID: -742045545905505941}
   - {fileID: -6995014526205491172}
   - {fileID: 576974402266346128}
@@ -1590,6 +1591,7 @@ MonoBehaviour:
   - {fileID: 8358389548387995179}
   - {fileID: -5216756693856848859}
   - {fileID: -2327561858686472170}
+  - {fileID: -4152565486823396483}
   - {fileID: -8048353546090930533}
   - {fileID: 3491923934104042711}
   - {fileID: 3439862279395027509}
@@ -1601,8 +1603,6 @@ MonoBehaviour:
   - {fileID: -4946642454355271702}
   - {fileID: -4869199545838141487}
   - {fileID: -7422862290694326858}
-  - {fileID: 7151215931624231905}
-  - {fileID: -4152565486823396483}
   customLoaderName: 
   m_renderMode: 1
   m_latencyOptimization: 0
@@ -1709,7 +1709,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f647cc0545697264a9878224faada6d5, type: 3}
   m_Name: MetaQuestFeature Android
   m_EditorClassIdentifier: Unity.XR.OpenXR.Features.MetaQuestSupport::UnityEngine.XR.OpenXR.Features.MetaQuestSupport.MetaQuestFeature
-  m_enabled: 1
+  m_enabled: 0
   nameUi: Meta Quest Support
   version: 1.0.0
   featureIdInternal: com.unity.openxr.feature.metaquest
